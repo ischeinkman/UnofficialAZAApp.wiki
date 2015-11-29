@@ -2,7 +2,8 @@
 Chapter Packs are bundles of chapter information the app uses to download event information and load contact information. They contain 2 parts: a file called "EventFeed.txt" containing event feed information, and a file called "ContactList.csv" (*NOTE: Old versions called "AlephNameSchYAddMailNum.csv"*). The files can either be stored in a .zip file or folder whose name begins with the string "Chapter Pack". 
 
 #Loading Chapter Packs
-Chapter Packs can be loaded into the app simply by downloading them. The app should detect the new Pack in the Downloads folder and load it by itself. Loaded Chapter Packs are then removed from the Downloads folder. Note that only one Chapter Pack can be loaded at a time; downloading another Chapter Pack will overwrite any previous data.
+For old versions of the app, Chapter Packs can be loaded into the app simply by downloading them. The app should detect the new Pack in the Downloads folder and load it by itself. Loaded Chapter Packs are then removed from the Downloads folder. Note that only one Chapter Pack can be loaded at a time; downloading another Chapter Pack will overwrite any previous data.
+Starting with dev builds from 11/28, Chapter Packs must be loaded manually. Go to Settings, click Load Chapter Pack, and select the pack to load from the list. The loaded pack will not be deleted. 
 
 #Creating Chapter Packs
 
